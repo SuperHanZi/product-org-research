@@ -2,10 +2,10 @@
 
 摘要：横向对照中美五大科技巨头的顶层集权模式、两类算力与现金流飞轮及消费与创造者智能体双轨分化，提炼组织演化规律与 2027 观察指标。
 
-> **版本号**：v0.2.0（正式发布日期：2026-12-20，北京时间）
-> **历史版本**：[v0.1.0（三巨头基线）](editions/v0.1.0_2026-12-20.md)
-> **关联单公司基线**：[Google v0.3.0](../google/latest.md) ｜ [阿里巴巴 v0.1.0](../alibaba/latest.md) ｜ [亚马逊 v0.1.0](../amazon/latest.md) ｜ [字节跳动 v0.1.0](../bytedance/latest.md) ｜ [腾讯 v0.1.0](../tencent/latest.md)
-> **研究方法**：[product-org-analysis v0.4.0](../../skills/product-org-analysis/SKILL.md)
+> **版本号**：v0.2.1（正式发布日期：2026-12-20，北京时间）
+> **历史版本**：[v0.1.0（三巨头基线）](editions/v0.1.0_2026-12-20.md) ｜ [v0.2.0（五巨头基线）](editions/v0.2.0_2026-12-20.md)
+> **关联单公司基线**：[Google v0.4.0](../google/latest.md) ｜ [阿里巴巴 v0.1.0](../alibaba/latest.md) ｜ [亚马逊 v0.1.0](../amazon/latest.md) ｜ [字节跳动 v0.1.0](../bytedance/latest.md) ｜ [腾讯 v0.1.0](../tencent/latest.md)
+> **研究方法**：[product-org-analysis v0.4.1](../../skills/product-org-analysis/SKILL.md)
 
 > [!IMPORTANT]
 > **证据分级沿用说明**：本横向对比汇总五份单公司报告的已核实事实与推演结论，继续严格区分 `✅ 一手/权威来源已核实`、`🟡 权威二手待进一步核实` 与 `⚠️ 推断/未获公开证实`。本版在 `v0.1.0`（Google、阿里巴巴、亚马逊）基础上新增**字节跳动（ByteDance）**与**腾讯（Tencent）**，将样本从“公共云与自研芯片三巨头”扩展至“超级应用与社交生态五巨头”。
@@ -29,11 +29,11 @@
 | 对比维度 | Google | 阿里巴巴（Alibaba） | 亚马逊（Amazon） | 字节跳动（ByteDance） | 腾讯（Tencent） |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **顶层权力收拢动作** | 2026-08-06 Hassabis 转 Chairman，Koray Kavukcuoglu 以 SVP 直报 Sundar Pichai（`✅`） | 2026-03-16 吴泳铭身兼集团 CEO、阿里云董事长兼 CEO 及直管 `Alibaba Token Hub（ATH）`（`✅`） | 2025-12-17 双重重组：Peter DeSantis 直报 Andy Jassy 统合模型/芯片/量子；AWS 新设 `Agentic AI` 事业群（`✅`） | 2026-12-08 梁汝波拆掉六大 BU 制、转向职能化并兼任 `Seed Model` 负责人拉平九大条线直报（`🟡`）；张一鸣保留超 50% 投票权（`✅`） | 2025 年初 C 端 AI 产品向 CSIG 集结；2025-12 姚顺雨任首席 AI 科学家直报刘炽平并双线兼管 TEG 核心部门；2026-07 合并成立统一 `基础模型部`（`✅`） |
-| **真实一级部门分工** | 4 条柱子：`Google DeepMind`、`Google Labs & Gemini App`、`Google Cloud`、`AI & Technical Infrastructure`（`✅`） | 3 大实权集群：`ATH 事业群`、`AI 云与算力服务`（阿里云 + 平头哥）、`阿里电商事业群`（含 Alibaba.com）（`✅`） | 4 大一级组织：`统一模型/芯片/量子底座`、`AWS`、`Devices & Services`、`Worldwide Amazon Stores`（`✅`） | 3 条协同战线：`Seed Model + AI 数据与安全`、`Flow / 产品战略中台 / 豆包工作`、`火山引擎（创造力服务平台）+ 抖音/TikTok`（`✅`/`🟡`） | 6 大事业群联邦 + 顶层办公室：`CEO/总裁办公室`、`TEG`（混元与蓬莱）、`CSIG`（云与 AI 应用）、`WXG`（微信）、`IEG/PCG`（游戏与内容）、`CDG`（广告与金科）（`✅`） |
-| **现金牛与云利润引擎** | **Google Cloud** FY2025 营收 **US\$58.7B**、营业利润 **US\$13.9B**（利润率 **23.7%**）；总营收 US\$402.8B（`✅`） | **AI 云与算力服务** Q2 FY2027 单季营收 **609.73 亿元人民币**（+53%）、EBITA **88.38 亿元**（**14.5%**）；叠加电商 EBITA **388.51 亿元**对冲 AI 实验室亏损 **105.03 亿元**（`✅`） | **AWS** FY2025 营收 **US\$128.7B**（+20%）、营业利润 **US\$45.6B**（**35.4%**，以 **18.0%** 营收贡献集团 **57.0%** 利润）（`✅`） | 抖音 / TikTok / 红果广告电商跨业务输血（2024 年营收约 US\$1,550 亿、净利约 US\$330 亿 `🟡`）；火山引擎大模型 ARR 超 **500 亿元人民币**（`🟡`），超半数 `Seedance` 收入来自中国境外（`✅`） | 2025 总营收 **7,517.66 亿元人民币**、自由现金流 **1,826 亿元**、毛利率升至 **56%–58%**（`AIM+` 营销服务 +19%、增值服务 3,692.81 亿元）；腾讯云 2025 规模化盈利（`✅`） |
+| **真实一级部门分工** | 5 条柱子：`Knowledge & Information (K&I)`、`Google DeepMind`、`Google Labs & Gemini App`、`Google Cloud`、`AI & Technical Infrastructure`（`✅`） | 3 大实权集群：`ATH 事业群`、`AI 云与算力服务`（阿里云 + 平头哥）、`阿里电商事业群`（含 Alibaba.com）（`✅`） | 4 大一级组织：`统一模型/芯片/量子底座`、`AWS`、`Devices & Services`、`Worldwide Amazon Stores`（`✅`） | 3 条协同战线：`Seed Model + AI 数据与安全`、`Flow / 产品战略中台 / 豆包工作`、`火山引擎（创造力服务平台）+ 抖音/TikTok`（`✅`/`🟡`） | 6 大事业群联邦 + 顶层办公室：`CEO/总裁办公室`、`TEG`（混元与蓬莱）、`CSIG`（云与 AI 应用）、`WXG`（微信）、`IEG/PCG`（游戏与内容）、`CDG`（广告与金科）（`✅`） |
+| **现金牛与云利润引擎** | **`K&I` 搜索/广告**：Google 广告 FY2025 **US\$294.7B**（占总营收 US\$402.8B 的 **73.2%**，`AI Mode` 月活破 10 亿并铺开多轮广告）+ **Google Cloud** 营收 **US\$58.7B**、营业利润 **US\$13.9B**（**23.7%**）（`✅`） | **AI 云与算力服务** Q2 FY2027 单季营收 **609.73 亿元人民币**（+53%）、EBITA **88.38 亿元**（**14.5%**）；叠加电商 EBITA **388.51 亿元**对冲 AI 实验室亏损 **105.03 亿元**（`✅`） | **AWS** FY2025 营收 **US\$128.7B**（+20%）、营业利润 **US\$45.6B**（**35.4%**，以 **18.0%** 营收贡献集团 **57.0%** 利润）（`✅`） | 抖音 / TikTok / 红果广告电商跨业务输血（2024 年营收约 US\$1,550 亿、净利约 US\$330 亿 `🟡`）；火山引擎大模型 ARR 超 **500 亿元人民币**（`🟡`），超半数 `Seedance` 收入来自中国境外（`✅`） | 2025 总营收 **7,517.66 亿元人民币**、自由现金流 **1,826 亿元**、毛利率升至 **56%–58%**（`AIM+` 营销服务 +19%、增值服务 3,692.81 亿元）；腾讯云 2025 规模化盈利（`✅`） |
 | **自研芯片与算力 CapEx 飞轮** | Amin Vahdat 统领 **TPU v6 Trillium / v7 Ironwood** 与 **Axion**；Gemini 2.0 训练推理 100% 跑 TPU；向 Anthropic 开放最高 **100 万颗 TPU**（`✅`） | **平头哥真武 PPU**（上云超 10 万片，M890 → V900）；三年 **3,800 亿元人民币** CapEx 承诺 18 个月已投约 **2,401 亿元**（`✅`；港股递表 `🟡`） | **Annapurna Trainium 2/3/4** 与 **Inferentia**；FY2026 CapEx 指引约 **US\$200B**；与 FMR 合署产出 `Ergo`；锁定 Anthropic 与 OpenAI 各 **US\$100B+** 云承诺（`✅`） | **停增通用 GPU IaaS**；2026 AI CapEx 超 **2,000 亿元人民币**（评估最高 US\$700–1,000 亿 `🟡`）；复用 **US\$30 旧推荐芯片**跑视频、`Seed-OSS` 跑通国产卡预训练（`✅`）；博通 ASIC 在研（`🟡`） | 2024/2025 全年 CapEx **767.60 亿 / 791.98 亿元人民币**，物业设备净值增 87% 至 **1,499.05 亿元**；`蓬莱实验室`（`紫霄`/`沧海`/`玄灵`）、超 **200 万台**服务器、国产芯片单卡吞吐提效 **5 倍**（`✅`） |
 | **开源 vs 闭源策略** | 闭源旗舰 **Gemini 4** + 开放权重 **Gemma**（`✅`） | **分层开源**：中小尺寸 Apache 2.0（`Qwen4-35B-A3B`）+ 超大参数商业门槛 + 闭源旗舰 `Qwen4-Max`（`✅`） | 从闭源 `Nova` 补强开放权重：2026-12-01 发布 1.1T **`Amazon Ergo`** + 开源 **`Strands Harness`**（`✅`） | 开源工具矩阵为主（`UI-TARS-desktop`、`coze-studio`、`trae-agent`、`seed-oss`）；核心 `Seed 2.x` 与 `Seedance` 闭源商业变现，张一鸣定调“坚决不蒸馏”（`✅`/`🟡`） | **LLM 全量拥抱 Apache 2.0**：`Hy3` / `Hy4 Preview`（周处理 14.7 万亿词元登顶 OpenRouter 第 1）/ `Hy4 flash`（中国境外启 `Tencent Hy`），叠加 `Hy3D` / `HunyuanVideo` 多模态开源（`✅`） |
-| **消费级主动智能体（Proactive Personal Agent）** | **`Gemini App`**（`Tasks` + `Agent` 标签页 + `Live`），跑在 Cloud `Agent Compute Engine` 隔离虚拟机（`✅`） | **`千问 App`**（打通淘宝/淘宝闪购/支付宝/飞猪/高德 + AI 眼镜）与 **`夸克 Quark`** 双品牌，全平台 MAU 破 3 亿（`✅`） | 防御性有限合流：`Alexa+` 与 `Rufus` 合并为 **`Alexa for Shopping`**（2026-05），配 `Buy for Me` 并起诉 Perplexity Comet（`✅`） | **`豆包 App`**（3.3 亿用户 `✅`）+ 豆包输入法 + `Ola Friend` 耳机 + 努比亚 **NaviX Ultra** 量产手机 + 特斯拉中国境内座舱；中国境外 `Cici` 更名 **`Dola`**（`✅`） | 双层推进：CSIG **`腾讯元宝`**（春节 10 亿元红包后 DAU 破 5,000 万 / MAU 1.14 亿）+ **`元宝搜索`** + `ima`；WXG 严控关系链仅以公开内容做 AI 搜索并灰度原生 **`「小微」`**（`✅`） |
+| **消费级主动智能体（Proactive Personal Agent）** | **`Gemini App`**（`Tasks` + `Agent` 标签页 + `Live`）与 **`Search AI Mode`**（`g.ai`），通过 **`Gemini Notebook` + `Personal Intelligence`** 跨部门共享上下文，跑在 Cloud 隔离虚拟机底座（`✅`） | **`千问 App`**（打通淘宝/淘宝闪购/支付宝/飞猪/高德 + AI 眼镜）与 **`夸克 Quark`** 双品牌，全平台 MAU 破 3 亿（`✅`） | 防御性有限合流：`Alexa+` 与 `Rufus` 合并为 **`Alexa for Shopping`**（2026-05），配 `Buy for Me` 并起诉 Perplexity Comet（`✅`） | **`豆包 App`**（3.3 亿用户 `✅`）+ 豆包输入法 + `Ola Friend` 耳机 + 努比亚 **NaviX Ultra** 量产手机 + 特斯拉中国境内座舱；中国境外 `Cici` 更名 **`Dola`**（`✅`） | 双层推进：CSIG **`腾讯元宝`**（春节 10 亿元红包后 DAU 破 5,000 万 / MAU 1.14 亿）+ **`元宝搜索`** + `ima`；WXG 严控关系链仅以公开内容做 AI 搜索并灰度原生 **`「小微」`**（`✅`） |
 | **创造者工作台（Builder Harness）** | **独立代码原生平台**：停服消费线 `Gemini CLI`，收敛至 DeepMind **`Antigravity`**（含 `Knowledge Work` 布局）（`✅`） | **独立平台 + 合流底座**：商业 **`Qoder`** 与开源 **`Qwen Code 1.0`** 合流 + **`通义灵码`**（中国境内政企）+ `Wukong/QwenWork` + 跨境 `Accio Work`（`✅`） | **三层解耦平台**：AWS **`Kiro`** + 开源 **`Strands Harness / Box`** + 收费治理原语 **`Bedrock AgentCore`**（`✅`） | **办公套件收编**：`MarsCode` 并入 `TRAE`（三层地域模型隔离），2026-08 `TRAE`、`扣子` 与飞书并入 **`豆包工作`**（合计 ARR 超 65 亿元）；与剪映/即梦形成双支点（`✅`/`🟡`） | **办公套件收编**：`腾讯元器`（11-09）与 `QClaw`（12-24）停服/停运分流；**`CodeBuddy` 更名 `WorkBuddy Code`**（12-14）并入 **`Buddy One`** 统一计费体系 + 企业级 `ADP`（`✅`） |
 | **最核心的结构性张力** | DeepMind 研究独立性下降 vs 广告盘防守；原 VS Code 系 `Antigravity IDE` 不支持企业且更新放缓（`✅`/`⚠️`） | 工业化大兵团集权 vs 顶尖研究者留存（2026-03 林俊旸离职）；中国境外地缘合规阻碍；千问/夸克品牌重叠（`✅`/`🟡`/`⚠️`） | 与头号云租户 Anthropic（`Claude Code`）正面竞合；强 P&L 分裂（零售起诉 Perplexity 而 AWS 同季签其为客户）；高 CapEx 压自由现金流（`✅`/`⚠️`） | 基座语言模型短期代差 + 地缘断供双杀（`TRAE` 美国区剥离自家主力模型）；`Flow` 背商业化指标却无上游定价权导致订阅流失（`✅`/`🟡`/`⚠️`） | WXG 社交净土红线 vs CSIG 买量 KPI（微信春节屏蔽自家元宝红包）；`CodeBuddy` 更名弱化独立开发者工具锐度，底层标准偏追随（`✅`/`⚠️`） |
 
@@ -45,7 +45,7 @@
 
 ```mermaid
 flowchart TD
-    G_TOP["Google (SVP 直报收权): Pichai 统筹四大一级部门"]
+    G_TOP["Google (SVP 直报收权): Pichai 统筹五大一级部门 (含 K and I 搜索广告)"]
     A_TOP["阿里巴巴 (三重身份集权): 吴泳铭兼管集团 / 阿里云 / ATH"]
     Z_TOP["亚马逊 (双轨解耦重组): Jassy 直管 DeSantis 底座与 AWS"]
     B_TOP["字节跳动 (拆 BU 职能直管): 梁汝波兼管 Seed Model 九大条线"]

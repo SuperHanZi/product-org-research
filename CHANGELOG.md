@@ -4,6 +4,16 @@
 
 > **版本规则**：遵循语义化版本控制（SemVer）与增新不删旧（Append-Only）原则。发布日期统一采用北京时间（`YYYY-MM-DD`）。
 
+## [v0.3.0] — 2026-12-20（北京时间）
+
+- **单公司报告重大增量升级**：
+  - **Google**：发布 [v0.4.0](reports/google/editions/v0.4.0_2026-12-20.md)（补齐第五大真实一级部门 `Knowledge & Information (K&I)` 与 2,947 亿美元广告现金牛，升级双现金牛 + 自研 TPU 飞轮，专项拆解 `Search AI Mode` 破十亿月活、`AI Max` / `Multiturn Ads` 与联通 `Gemini Notebook` 的三层组织与损益表逻辑；保留 `v0.1.0–v0.3.0` 全部历史快照）。
+- **横向对比同步修正**：
+  - **跨公司横向对比**：发布 [v0.2.1](reports/comparative/editions/v0.2.1_2026-12-20.md)（同步 Google 五大真实一级部门、广告现金牛与 `Gemini Notebook` 上下文桥口径）。
+- **方法论与协作治理升级**：
+  - [`skills/product-org-analysis/SKILL.md`](skills/product-org-analysis/SKILL.md) 升级至 `v0.4.1`（更新 Google 五大真实一级部门与双现金牛示范案例）。
+  - [`skills/intent-alignment/SKILL.md`](skills/intent-alignment/SKILL.md) 升级至 `v0.2.0` 及 [`AGENTS.md`](AGENTS.md) 第 5 节：落实 2026-12-20 用户常驻授权，对通过自动化脱敏与格式校验的常规增量演进实行自主提交、打标与推送，仅在遇关键歧义、不可逆操作或数据边界存疑时请示。
+
 ## [v0.2.0] — 2026-12-20（北京时间）
 
 - **新增单公司研究报告**：

@@ -1,8 +1,19 @@
 # Google 研究报告版本演进账本（CHANGELOG）
 
-摘要：记录 Google（Gemini 与 Antigravity）组织研究报告自 v0.1.0 至 v0.3.0 的增新不删旧演进轨迹、修正要点与证据升级记录。
+摘要：记录 Google（Gemini、Search AI Mode 与 Antigravity）组织研究报告自 v0.1.0 至 v0.4.0 的增新不删旧演进轨迹、修正要点与证据升级记录。
 
 > **治理原则**：`Append-Only`（增新不删旧）。历史快照永久冻结于 `editions/` 目录，绝不覆盖或删除旧版原件。
+
+## [v0.4.0] — 2026-12-20（北京时间）
+
+- **快照文件**：[editions/v0.4.0_2026-12-20.md](editions/v0.4.0_2026-12-20.md)
+- **类型**：`MINOR`（补齐第五大真实一级部门 `K&I`、深挖 `Search AI Mode` 与 `Gemini Notebook` 跨部门联通逻辑）
+- **核心新增与修正**：
+  - 将 Google 真实组织版图从四条柱子升级为**五大真实一级部门（Product Areas）**：补齐 **`Knowledge & Information（K&I）`**（SVP Nick Fox，2024-10-17 接棒 Prabhakar Raghavan；VP Liz Reid 掌管搜索；VP/GM Vidhya Srinivasan 掌管 Ads & Commerce，守住 2025 年 2,947 亿美元 / 73.2% 广告现金牛）。
+  - 升级两张 Mermaid 图（`flowchart TD` 五大部门与跨部门边、`flowchart LR` 2,947 亿美元广告 + 587 亿美元云双现金牛加自研 TPU 飞轮）。
+  - 新增第 3 章专项分析：2024-10-17 剥离 `Gemini App` 的创新者窘境解耦；`SGE` → `AI Overviews` → `AI Mode`（`g.ai`，2026-05 月活破 10 亿、嵌入 `Antigravity` 即时生成 UI、2026-11 升级 `Gemini 4 Hydrogen` 与 `Personal Intelligence`）；`Google Ads` 向 `AI Max` 与美国 `Multiturn Ads`（多轮对话广告，赞助与自然商品点击率基本持平）演进。
+  - 从认知状态机互补、`K&I` × `Google Labs` 跨部门可携式上下文资产层、以及广告漏斗 vs 订阅漏斗损益表防火墙三层剖析 **`Search AI Mode` 联通 `Gemini Notebook`（原 `NotebookLM`，2026-07-16 更名并配备安全云端计算机）** 的底层逻辑。
+  - 扩展 2027–2028 五项演进预判与待观察项收口。
 
 ## [v0.3.0] — 2026-12-20（北京时间）
 

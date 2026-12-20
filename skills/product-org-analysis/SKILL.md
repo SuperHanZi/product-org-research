@@ -7,7 +7,7 @@ description: 组织感知的产品研究法。当需要深入理解一个产品/
 
 摘要：把"人"、真实一级部门、汇报线与算力/营收飞轮作为产品研究核心坐标，通过五步法与三级证据分级解释产品成因并预判演化方向。
 
-> **版本号**：v0.4.0（正式发布日期：2026-12-20，北京时间）
+> **版本号**：v0.4.1（正式发布日期：2026-12-20，北京时间）
 
 ## 核心理念
 
@@ -83,7 +83,7 @@ description: 组织感知的产品研究法。当需要深入理解一个产品/
 
 ## 示范案例（2026）
 
-1. **Google（四大真实一级部门）**：`Google DeepMind`（Gemini 模型 + Antigravity 智能体平台）、`Google Labs & Gemini App`（Josh Woodward，消费级 `Tasks` / `Agent` 标签页 / `Live`）、`Google Cloud`（Thomas Kurian，2025 营收 587 亿美元、营业利润 139 亿美元，企业许可与 `Gemini CLI`）、`AI & Technical Infrastructure`（Amin Vahdat，TPU v6/v7 统一硬件底座）。2026-06-18 `Gemini CLI` 消费线迁入 DeepMind `Antigravity CLI`；2026-08 Hassabis 转任 Chairman、Koray Kavukcuoglu 以 SVP 直报 Pichai，提示研究独立性让位于全栈商业化协同。
+1. **Google（五大真实一级部门与双现金牛飞轮）**：`Knowledge & Information（K&I）`（Nick Fox / Liz Reid / Vidhya Srinivasan，2025 广告营收 2,947 亿美元，Search `AI Mode` 月活破 10 亿并铺开多轮对话广告）、`Google DeepMind`（Gemini 模型 + Antigravity 智能体平台）、`Google Labs & Gemini App`（Josh Woodward，消费级 `Tasks` / `Agent` 标签页 / `Live` / `Gemini Notebook`）、`Google Cloud`（Thomas Kurian，2025 营收 587 亿美元、营业利润 139 亿美元，企业许可与 `Gemini CLI`）、`AI & Technical Infrastructure`（Amin Vahdat，TPU v6/v7 统一硬件底座）。2024-10 `Gemini App` 从 `K&I` 剥离解耦创新者窘境；2026-06-18 `Gemini CLI` 消费线迁入 DeepMind `Antigravity CLI`；2026-07 `Gemini Notebook`（原 `NotebookLM`）作为跨 `K&I`（`AI Mode`）与 `Google Labs`（`Gemini App`）的可携式上下文资产层实现广告与订阅防火墙；2026-08 Hassabis 转任 Chairman、Koray Kavukcuoglu 以 SVP 直报 Pichai。
 2. **阿里巴巴（“通云哥”+ Token Hub 集权）**：吴泳铭以集团 CEO + 阿里云董事长兼 CEO + 直管 `Alibaba Token Hub（ATH）` 三重身份收拢算力、模型与智能体入口；2026 年财报重塑为 `AI 云与算力服务`（阿里云 + 平头哥）对冲 `AI 实验室与应用` 亏损；商业 `Qoder` 与开源 `Qwen Code 1.0` 合流底层智能体运行底座。
 3. **亚马逊（2025-12 双重重组）**：Peter DeSantis 直报 CEO 统合 `AGI / FMR` 与 `Annapurna Labs` 自研芯片（产出开源权重 `Amazon Ergo`）；AWS 新设 `Agentic AI` 事业群开源 `Strands Harness` 以解耦与头号云租户 Anthropic（`Claude Code`）的竞合张力；消费侧有限合流 `Alexa for Shopping` 并起诉外部购物智能体以保卫广告现金牛。
 4. **字节跳动（拆 BU 直管基模 + 现金牛输血异构算力 + 豆包工作台收编）**：梁汝波在 2026-12 拆掉六大 BU 制、亲自兼任 `Seed Model` 负责人拉平九大条线直报；火山引擎基本停增通用 GPU IaaS，靠抖音/TikTok 现金牛跨业务输血 2,000+ 亿元人民币 CapEx，以旧推荐芯片复用跑 `Seedance`（超半数收入来自中国境外）与国产卡预训练构筑内循环飞轮；`MarsCode` 收编为 `Trae - Plugin`，`TRAE` / 扣子与飞书并入 `豆包工作`（与剪映/即梦形成双支点）。
